@@ -1,5 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
 .venv
 __pycache__
 go.sum
 Makefile
 *.swp
+venv/
+ENV/
+
+# Результати обробки зображень
+*.jpg
+
+.DS_Store
