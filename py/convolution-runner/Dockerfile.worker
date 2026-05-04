@@ -1,0 +1,4 @@
+FROM lionell/parcs-py
+RUN pip install --upgrade docker Pillow numpy scipy
+COPY worker.py .
+CMD [ "python", "worker.py" ]
